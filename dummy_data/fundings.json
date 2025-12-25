@@ -1,0 +1,112 @@
+{
+  "name": "Series B Funding Round",
+  "companies": [
+    {
+      "id": "cmp_001"
+    }
+  ],
+  "date": {
+    "year": 2024,
+    "month": 6,
+    "day": 15
+  },
+  "currency": "USD",
+  "amount": {
+    "value": 25000000.0
+  },
+  "amountInOtherCurrencies": {
+    "EUR": {
+      "value": 23000000.0
+    },
+    "GBP": {
+      "value": 19800000.0
+    },
+    "SGD": {
+      "value": 33700000.0
+    },
+    "USD": {
+      "value": 25000000.0
+    },
+    "INR": {
+      "value": 2080000000.0
+    }
+  },
+  "investorList": [
+    {
+      "id": "investor_001",
+      "type": "VC",
+      "isFirstInvestment": true,
+      "isLead": true,
+      "domain": "venturecapital.com",
+      "investorType": "Institutional",
+      "idx": 0
+    },
+    {
+      "id": "investor_002",
+      "type": "Angel",
+      "isFirstInvestment": false,
+      "isLead": false,
+      "domain": "angelinvestors.org",
+      "investorType": "Individual",
+      "idx": 1
+    }
+  ],
+  "facilitatorsList": [
+    {
+      "id": "facilitator_001",
+      "type": "Investment Bank",
+      "domain": "globalbank.com",
+      "isLead": true,
+      "idx": 0
+    }
+  ],
+  "revenueMultiple": 8.5,
+  "valuation": {
+    "baseCurrency": "USD",
+    "amount": {
+      "value": 200000000.0,
+      "max": 220000000.0,
+      "min": 180000000.0
+    },
+    "normalizedAmount": {
+      "value": 200000000.0,
+      "max": 220000000.0,
+      "min": 180000000.0
+    },
+    "amountInOtherCurrencies": {
+      "EUR": {
+        "value": 184000000.0,
+        "max": 202000000.0,
+        "min": 166000000.0
+      },
+      "GBP": {
+        "value": 158000000.0,
+        "max": 174000000.0,
+        "min": 142000000.0
+      },
+      "SGD": {
+        "value": 270000000.0,
+        "max": 297000000.0,
+        "min": 243000000.0
+      },
+      "USD": {
+        "value": 200000000.0,
+        "max": 220000000.0,
+        "min": 180000000.0
+      },
+      "INR": {
+        "value": 16600000000.0,
+        "max": 18260000000.0,
+        "min": 14940000000.0
+      }
+    }
+  },
+  "createdDate": {
+    "year": 2024,
+    "month": 6,
+    "day": 16,
+    "hours": 14,
+    "minutes": 30,
+    "seconds": 45
+  }
+}

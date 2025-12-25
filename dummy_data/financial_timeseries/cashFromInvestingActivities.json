@@ -1,0 +1,97 @@
+[
+  {
+    "id": "ts_001",
+    "attributeName": "CashFlowInvestingActivity",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101"],
+    "data": {
+      "amount": {
+        "INR": { "value": -65000000.0 },
+        "USD": { "value": -780000.0 },
+        "EUR": { "value": -725000.0 },
+        "GBP": { "value": -620000.0 },
+        "SGD": { "value": -1050000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2021 }
+    }
+  },
+  {
+    "id": "ts_002",
+    "attributeName": "CashFlowInvestingActivity",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101"],
+    "data": {
+      "amount": {
+        "INR": { "value": -78000000.0 },
+        "USD": { "value": -935000.0 },
+        "EUR": { "value": -870000.0 },
+        "GBP": { "value": -745000.0 },
+        "SGD": { "value": -1260000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2022 }
+    }
+  },
+  {
+    "id": "ts_003",
+    "attributeName": "CashFlowInvestingActivity",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101"],
+    "data": {
+      "amount": {
+        "INR": { "value": -86000000.0 },
+        "USD": { "value": -1030000.0 },
+        "EUR": { "value": -960000.0 },
+        "GBP": { "value": -825000.0 },
+        "SGD": { "value": -1390000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2023 }
+    }
+  },
+  {
+    "id": "ts_004",
+    "attributeName": "CashFlowInvestingActivity",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101"],
+    "data": {
+      "amount": {
+        "INR": { "value": -95000000.0 },
+        "USD": { "value": -1140000.0 },
+        "EUR": { "value": -1060000.0 },
+        "GBP": { "value": -910000.0 },
+        "SGD": { "value": -1530000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2024 }
+    }
+  },
+  {
+    "id": "ts_005",
+    "attributeName": "CashFlowInvestingActivity",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101"],
+    "data": {
+      "amount": {
+        "INR": { "value": -110000000.0 },
+        "USD": { "value": -1320000.0 },
+        "EUR": { "value": -1230000.0 },
+        "GBP": { "value": -1050000.0 },
+        "SGD": { "value": -1770000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2025 }
+    }
+  }
+]

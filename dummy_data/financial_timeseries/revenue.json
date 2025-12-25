@@ -1,0 +1,97 @@
+[
+  {
+    "id": "ts_001",
+    "attributeName": "Revenue",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101", "cmp_102"],
+    "data": {
+      "amount": {
+        "INR": { "value": 620000000.0 },
+        "USD": { "value": 7450000.0 },
+        "EUR": { "value": 6950000.0 },
+        "GBP": { "value": 6000000.0 },
+        "SGD": { "value": 10100000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2021 }
+    }
+  },
+  {
+    "id": "ts_002",
+    "attributeName": "Revenue",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101", "cmp_102"],
+    "data": {
+      "amount": {
+        "INR": { "value": 720000000.0 },
+        "USD": { "value": 8650000.0 },
+        "EUR": { "value": 8050000.0 },
+        "GBP": { "value": 6950000.0 },
+        "SGD": { "value": 11700000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2022 }
+    }
+  },
+  {
+    "id": "ts_003",
+    "attributeName": "Revenue",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101", "cmp_102"],
+    "data": {
+      "amount": {
+        "INR": { "value": 790000000.0 },
+        "USD": { "value": 9500000.0 },
+        "EUR": { "value": 8850000.0 },
+        "GBP": { "value": 7650000.0 },
+        "SGD": { "value": 12800000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2023 }
+    }
+  },
+  {
+    "id": "ts_004",
+    "attributeName": "Revenue",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101", "cmp_102"],
+    "data": {
+      "amount": {
+        "INR": { "value": 850000000.0 },
+        "USD": { "value": 10200000.0 },
+        "EUR": { "value": 9500000.0 },
+        "GBP": { "value": 8200000.0 },
+        "SGD": { "value": 13800000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2024 }
+    }
+  },
+  {
+    "id": "ts_005",
+    "attributeName": "Revenue",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101", "cmp_102"],
+    "data": {
+      "amount": {
+        "INR": { "value": 950000000.0 },
+        "USD": { "value": 11400000.0 },
+        "EUR": { "value": 10600000.0 },
+        "GBP": { "value": 9150000.0 },
+        "SGD": { "value": 15400000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2025 }
+    }
+  }
+]

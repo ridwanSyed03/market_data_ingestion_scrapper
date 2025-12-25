@@ -1,0 +1,306 @@
+{
+  "id": "cmp_001",
+  "name": "Acme Technologies Pvt Ltd",
+  "logo": "https://cdn.example.com/logos/acme.png",
+  "website": [
+    {
+      "url": "https://www.acmetech.com",
+      "isPrimary": "true"
+    }
+  ],
+  "foundedYear": 2016,
+  "shortDescription": "AI-powered enterprise software company",
+  "detailedDescription": "Acme Technologies builds AI-driven platforms for enterprise automation, analytics, and digital transformation.",
+  "contact": {
+    "emails": ["contact@acmetech.com"]
+  },
+  "locations": [
+    {
+      "city": { "name": "Bengaluru" },
+      "state": { "name": "Karnataka" },
+      "country": { "name": "India" },
+      "continent": { "name": "Asia" },
+      "cityGroup": [{ "name": "Bangalore Urban" }],
+      "countryGroup": [{ "name": "South Asia" }]
+    }
+  ],
+  "geosServed": {
+    "allGeosServed": {
+      "country": ["India", "United States"],
+      "isGlobal": true
+    },
+    "primaryGeosServed": {
+      "country": ["India"]
+    }
+  },
+  "stage": "Series B",
+  "isAcquirer": "true",
+  "hasInvestment": "true",
+  "hasFemaleFounder": "false",
+  "specialFlags": [
+    {
+      "name": "DeepTech",
+      "value": "AI"
+    }
+  ],
+  "editorRating": {
+    "rationale": "Strong growth with solid enterprise traction",
+    "rating": 4,
+    "lastUpdatedDate": {
+      "day": 10,
+      "month": 6,
+      "year": 2024
+    }
+  },
+  "keyPeople": [
+    {
+      "id": "per_001",
+      "name": {
+        "firstName": "Rahul",
+        "lastName": "Sharma"
+      },
+      "designation": "Founder & CEO"
+    }
+  ],
+  "geoRelevance": true,
+  "primaryTaxonomy": [
+    [
+      {
+        "id": "tax_001",
+        "name": "Artificial Intelligence",
+        "type": "Technology",
+        "classification": "Primary",
+        "curationType": "Manual"
+      }
+    ]
+  ],
+  "otherTaxonomy": [
+    [
+      {
+        "id": "tax_002",
+        "name": "Enterprise Software",
+        "type": "Industry",
+        "classification": "Secondary",
+        "curationType": "Manual"
+      }
+    ]
+  ],
+  "latestFundingRound": {
+    "name": "Series B",
+    "amount": {
+      "USD": { "value": 35000000 }
+    },
+    "baseCurrency": "USD",
+    "date": {
+      "day": 15,
+      "month": 3,
+      "year": 2024
+    }
+  },
+  "totalEquityFunding": {
+    "baseCurrency": "USD",
+    "amount": {
+      "USD": { "value": 55000000 }
+    }
+  },
+  "investors": [
+    {
+      "id": "inv_001",
+      "name": "Sequoia Capital",
+      "type": "VC",
+      "investorType": "Institutional",
+      "website": [{ "url": "https://www.sequoiacap.com" }]
+    }
+  ],
+  "facilitators": [
+    {
+      "id": "fac_001",
+      "type": "InvestmentBank"
+    }
+  ],
+  "firstIpoDate": {
+    "year": 2028,
+    "month": 9,
+    "day": 30
+  },
+  "listingExchangeLocations": [
+    {
+      "id": "nse_001",
+      "country": { "id": "IN", "name": "India" },
+      "continent": { "id": "AS", "name": "Asia" },
+      "countryGroup": [{ "id": "SAS", "name": "South Asia" }]
+    }
+  ],
+  "legalEntities": [
+    {
+      "id": "le_001",
+      "name": "Acme Technologies Private Limited"
+    }
+  ],
+  "socialMediaProfiles": {
+    "linkedin": "https://linkedin.com/company/acmetech",
+    "facebook": "https://facebook.com/acmetech",
+    "x": "https://x.com/acmetech",
+    "blog": "https://blog.acmetech.com"
+  },
+  "mobileApp": {
+    "appCount": 1,
+    "totalDownloads": 500000,
+    "totalReviews": 12000,
+    "weightedRatings": 4.5
+  },
+  "latestEmployeeCount": {
+    "value": 420,
+    "source": "Company Disclosure",
+    "asOnDate": {
+      "day": 31,
+      "month": 3,
+      "year": 2024
+    },
+    "growthDetails": {
+      "oneYear": {
+        "CAGR": 18,
+        "absolute": 65,
+        "period": {
+          "start": { "day": 31, "month": 3, "year": 2023 },
+          "end": { "day": 31, "month": 3, "year": 2024 }
+        }
+      }
+    }
+  },
+  "latestRevenue": {
+    "baseCurrency": "USD",
+    "amount": {
+      "USD": { "value": 42000000 },
+      "INR": { "value": 3480000000 },
+      "EUR": { "value": 39000000 },
+      "GBP": { "value": 33000000 },
+      "SGD": { "value": 56000000 }
+    },
+    "asOnDate": {
+      "day": 31,
+      "month": 3,
+      "year": 2024
+    },
+    "growthDetails": {
+      "oneYear": {
+        "CAGR": 22,
+        "period": {
+          "start": { "day": 31, "month": 3, "year": 2023 },
+          "end": { "day": 31, "month": 3, "year": 2024 }
+        }
+      },
+      "threeYear": {
+        "CAGR": 35,
+        "period": {
+          "start": { "day": 31, "month": 3, "year": 2021 },
+          "end": { "day": 31, "month": 3, "year": 2024 }
+        }
+      },
+      "fiveYear": {
+        "CAGR": 48,
+        "period": {
+          "start": { "day": 31, "month": 3, "year": 2019 },
+          "end": { "day": 31, "month": 3, "year": 2024 }
+        }
+      }
+    }
+  },
+  "latestNetProfit": {
+    "baseCurrency": "USD",
+    "amount": {
+      "USD": { "value": 6500000 },
+      "INR": { "value": 540000000 },
+      "EUR": { "value": 6000000 },
+      "GBP": { "value": 5200000 },
+      "SGD": { "value": 8700000 }
+    },
+    "asOnDate": {
+      "day": 31,
+      "month": 3,
+      "year": 2024
+    },
+    "growthDetails": {
+      "oneYear": {
+        "CAGR": 26,
+        "period": {
+          "start": { "day": 31, "month": 3, "year": 2023 },
+          "end": { "day": 31, "month": 3, "year": 2024 }
+        }
+      },
+      "threeYear": {
+        "CAGR": 41,
+        "period": {
+          "start": { "day": 31, "month": 3, "year": 2021 },
+          "end": { "day": 31, "month": 3, "year": 2024 }
+        }
+      },
+      "fiveYear": {
+        "CAGR": 55,
+        "period": {
+          "start": { "day": 31, "month": 3, "year": 2019 },
+          "end": { "day": 31, "month": 3, "year": 2024 }
+        }
+      }
+    }
+  },
+  "latestEBITDA": {
+    "baseCurrency": "USD",
+    "amount": {
+      "USD": { "value": 9800000 },
+      "INR": { "value": 810000000 },
+      "EUR": { "value": 9200000 },
+      "GBP": { "value": 7800000 },
+      "SGD": { "value": 13200000 }
+    },
+    "asOnDate": {
+      "day": 31,
+      "month": 3,
+      "year": 2024
+    }
+  },
+  "latestValuation": {
+    "baseCurrency": "USD",
+    "amount": {
+      "USD": { "value": 620000000 },
+      "INR": { "value": 51500000000 },
+      "EUR": { "value": 580000000 },
+      "GBP": { "value": 510000000 },
+      "SGD": { "value": 830000000 }
+    },
+    "asOnDate": {
+      "day": 15,
+      "month": 3,
+      "year": 2024
+    }
+  },
+  "tracxnScore": {
+    "overall": 78.5,
+    "size": 75.2,
+    "growth": 82.4,
+    "execution": 77.1,
+    "team": 80.3
+  },
+  "tracxnInvestmentScore": {
+    "overall": 8.2
+  },
+  "investmentCount": 4,
+  "statusUpdatedDate": {
+    "year": 2024,
+    "month": 6,
+    "day": 12,
+    "hours": 14,
+    "minutes": 30,
+    "seconds": 0
+  },
+  "peopleBackgroundFlags": [
+    {
+      "name": "Ex-Google",
+      "category": "PreviousEmployer"
+    },
+    {
+      "name": "IIT Alumnus",
+      "category": "Education"
+    }
+  ]
+}

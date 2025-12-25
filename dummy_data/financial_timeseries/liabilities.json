@@ -1,0 +1,97 @@
+[
+  {
+    "id": "ts_001",
+    "attributeName": "BalanceSheetLiability",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101"],
+    "data": {
+      "amount": {
+        "INR": { "value": 450000000.0 },
+        "USD": { "value": 5400000.0 },
+        "EUR": { "value": 5000000.0 },
+        "GBP": { "value": 4300000.0 },
+        "SGD": { "value": 7200000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2021 }
+    }
+  },
+  {
+    "id": "ts_002",
+    "attributeName": "BalanceSheetLiability",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101"],
+    "data": {
+      "amount": {
+        "INR": { "value": 520000000.0 },
+        "USD": { "value": 6250000.0 },
+        "EUR": { "value": 5800000.0 },
+        "GBP": { "value": 5000000.0 },
+        "SGD": { "value": 8350000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2022 }
+    }
+  },
+  {
+    "id": "ts_003",
+    "attributeName": "BalanceSheetLiability",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101"],
+    "data": {
+      "amount": {
+        "INR": { "value": 560000000.0 },
+        "USD": { "value": 6750000.0 },
+        "EUR": { "value": 6250000.0 },
+        "GBP": { "value": 5400000.0 },
+        "SGD": { "value": 9000000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2023 }
+    }
+  },
+  {
+    "id": "ts_004",
+    "attributeName": "BalanceSheetLiability",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101"],
+    "data": {
+      "amount": {
+        "INR": { "value": 600000000.0 },
+        "USD": { "value": 7250000.0 },
+        "EUR": { "value": 6700000.0 },
+        "GBP": { "value": 5800000.0 },
+        "SGD": { "value": 9650000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2024 }
+    }
+  },
+  {
+    "id": "ts_005",
+    "attributeName": "BalanceSheetLiability",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101"],
+    "data": {
+      "amount": {
+        "INR": { "value": 680000000.0 },
+        "USD": { "value": 8200000.0 },
+        "EUR": { "value": 7600000.0 },
+        "GBP": { "value": 6600000.0 },
+        "SGD": { "value": 10900000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2025 }
+    }
+  }
+]

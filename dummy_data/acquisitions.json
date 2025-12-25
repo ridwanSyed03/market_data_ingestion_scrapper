@@ -1,0 +1,103 @@
+{
+  "id": "ACQ-001",
+  "companyId": "COMP-123",
+  "domainName": "examplecorp.com",
+  "currency": "USD",
+
+  "announcementDate": {
+    "year": 2024,
+    "month": 3,
+    "day": 15
+  },
+
+  "totalAmountPaid": 50000000.0,
+  "amountPaidInStock": 20000000.0,
+  "amountPaidInCash": 30000000.0,
+
+  "synopsis": "ExampleCorp acquired TechNova to strengthen its AI product portfolio.",
+  "acquisitionType": "Full Acquisition",
+
+  "boardApprovalDate": {
+    "year": 2024,
+    "month": 3,
+    "day": 10
+  },
+
+  "sharePrice": {
+    "amount": 45.75,
+    "normalizedAmount": 45.75
+  },
+
+  "completionDate": {
+    "year": 2024,
+    "month": 6,
+    "day": 1
+  },
+
+  "stakesAcquired": "100%",
+
+  "valuation": {
+    "amount": 75000000.0,
+    "normalizedAmount": 75000000.0
+  },
+
+  "prominenceFactor": "High",
+
+  "acquirers": [
+    {
+      "id": "ACQ-CO-01",
+      "type": "Company",
+      "stakesAcquired": 100.0,
+
+      "totalAmountPaid": {
+        "amount": 50000000.0,
+        "normalizedAmount": 50000000.0
+      },
+
+      "amountPaidInStock": {
+        "amount": 20000000.0,
+        "normalizedAmount": 20000000.0
+      },
+
+      "amountPaidInCash": {
+        "amount": 30000000.0,
+        "normalizedAmount": 30000000.0
+      },
+
+      "facilitators": [
+        {
+          "id": 1,
+          "idx": 1,
+          "notablePeople": "John Smith",
+          "type": "CEO",
+          "isPrimary": true
+        }
+      ]
+    }
+  ],
+
+  "facilitators": [
+    {
+      "id": "FAC-01",
+      "notablePeople": "Michael Johnson",
+      "type": true,
+      "isPrimary": "Yes"
+    }
+  ],
+
+  "sellers": [
+    {
+      "id": "SELL-01",
+      "type": "Company",
+      "facilitators": [
+        {
+          "id": "SF-01",
+          "idx": 1,
+          "notablePeople": "David Lee",
+          "type": "Founder",
+          "isPrimary": true
+        }
+      ]
+    }
+  ]
+}

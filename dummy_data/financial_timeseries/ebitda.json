@@ -1,0 +1,97 @@
+[
+  {
+    "id": "ts_001",
+    "attributeName": "EBITDA",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101"],
+    "data": {
+      "amount": {
+        "INR": { "value": 160000000.0 },
+        "USD": { "value": 1920000.0 },
+        "EUR": { "value": 1780000.0 },
+        "GBP": { "value": 1530000.0 },
+        "SGD": { "value": 2560000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2021 }
+    }
+  },
+  {
+    "id": "ts_002",
+    "attributeName": "EBITDA",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101"],
+    "data": {
+      "amount": {
+        "INR": { "value": 180000000.0 },
+        "USD": { "value": 2160000.0 },
+        "EUR": { "value": 2000000.0 },
+        "GBP": { "value": 1720000.0 },
+        "SGD": { "value": 2880000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2022 }
+    }
+  },
+  {
+    "id": "ts_003",
+    "attributeName": "EBITDA",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101"],
+    "data": {
+      "amount": {
+        "INR": { "value": 195000000.0 },
+        "USD": { "value": 2340000.0 },
+        "EUR": { "value": 2170000.0 },
+        "GBP": { "value": 1870000.0 },
+        "SGD": { "value": 3120000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2023 }
+    }
+  },
+  {
+    "id": "ts_004",
+    "attributeName": "EBITDA",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101"],
+    "data": {
+      "amount": {
+        "INR": { "value": 210000000.0 },
+        "USD": { "value": 2520000.0 },
+        "EUR": { "value": 2340000.0 },
+        "GBP": { "value": 2010000.0 },
+        "SGD": { "value": 3360000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2024 }
+    }
+  },
+  {
+    "id": "ts_005",
+    "attributeName": "EBITDA",
+    "legalEntityId": "le_1001",
+    "companyIds": ["cmp_101"],
+    "data": {
+      "amount": {
+        "INR": { "value": 235000000.0 },
+        "USD": { "value": 2820000.0 },
+        "EUR": { "value": 2620000.0 },
+        "GBP": { "value": 2250000.0 },
+        "SGD": { "value": 3760000.0 }
+      }
+    },
+    "timestamp": {
+      "isRange": false,
+      "date": { "day": 31, "month": 3, "year": 2025 }
+    }
+  }
+]
